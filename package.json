@@ -1,0 +1,19 @@
+{
+  "name": "curriculum-examples",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Runnable TS snippets cited by the curriculum.",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "check-snippets": "node scripts/check-snippets.mjs",
+    "run": "tsx"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^20.0.0",
+    "dotenv": "^17.4.2",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
